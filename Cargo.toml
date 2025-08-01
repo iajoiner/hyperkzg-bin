@@ -1,0 +1,11 @@
+[package]
+name = "hyperkzg-bin"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+proof-of-sql = { git = "https://github.com/spaceandtimefdn/sxt-proof-of-sql.git", rev = "32271332741586c7be894ff9e5c90c092c63e4b6", default-features = false, features = ["hyperkzg_proof"] }
+ark-ec = "0.5.0"
+halo2curves = { version = "0.8.0", default-features = false }
+nova-snark = { git = "https://github.com/iajoiner/Nova.git", rev = "59a72e1129f7f49c66948bb576055b61e2bee3c5"}
+bincode = { version = "2", features = ["serde", "alloc"] }
